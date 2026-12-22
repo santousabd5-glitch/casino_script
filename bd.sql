@@ -1,4 +1,4 @@
--- phpMyAdmin SQL Dump
+-- phpMyAdmbin SQL Dump
 -- version 4.0.6
 -- http://www.phpmyadmin.net
 --
